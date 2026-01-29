@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/EFM2025RABAT/static/css/main.f855e6bc.css",
+    "main.js": "/EFM2025RABAT/static/js/main.0d4cf743.js",
+    "static/js/453.b85b565d.chunk.js": "/EFM2025RABAT/static/js/453.b85b565d.chunk.js",
+    "index.html": "/EFM2025RABAT/index.html",
+    "main.f855e6bc.css.map": "/EFM2025RABAT/static/css/main.f855e6bc.css.map",
+    "main.0d4cf743.js.map": "/EFM2025RABAT/static/js/main.0d4cf743.js.map",
+    "453.b85b565d.chunk.js.map": "/EFM2025RABAT/static/js/453.b85b565d.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f855e6bc.css",
+    "static/js/main.0d4cf743.js"
+  ]
+}
